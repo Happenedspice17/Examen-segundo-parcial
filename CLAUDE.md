@@ -1,6 +1,6 @@
 # Reglas para Claude
 
-Español de México, directo y corto.
+Respuestas a Charles: español de México, directas y cortas. README y docs: completos y profesionales, para quien los lea.
 
 Examen del 2.º parcial (oct 2023): un solo script C#, `Programa_3.cs`, que busca un mensaje secreto en archivos de texto. Terminado: solo mantenimiento.
 
